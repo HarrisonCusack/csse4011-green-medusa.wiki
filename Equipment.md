@@ -1,4 +1,3 @@
-# Equipment
 - Thingy:52 devices (x4)
 - nRF52840 Dongle
 - 3D printed mounting containers for sensors (x4)
