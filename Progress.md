@@ -1,5 +1,3 @@
-# Progress
-
 ## 13th of May
 - Created project wiki.
 - Obtained SEN54 and 3D printed mounting container from Matt.
