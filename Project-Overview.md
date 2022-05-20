@@ -1,5 +1,3 @@
-# Project Overview/Scenario
-
 ## Project and scenario description
 This project involves implementing an air quality and weather data station across a Bluetooth Mesh network. A number of Thingy:52 devices will be connected via the mesh network, each of which implements the code from Practical 1 of the course (i.e. weather station functionality, collecting data on temperature, humidity, etc.).
 
