@@ -25,3 +25,12 @@
 
 ## 20th of May
 - Decided on final roles for the project.
+- Submitted milestone project.
+
+## 21st of May
+- Committed code that involves setting up the mesh network.
+- Found an issue where we're unable to connect two Thingy:52 devices to the mesh network at once. Unable to provision both.
+
+## 22nd of May
+- Used the Segger debugging logs to find out that yesterday's error was a stack overflow issue.
+- Increased the BT_TX stack size, but the issue still persists. Will find a fix later.
