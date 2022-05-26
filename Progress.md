@@ -34,3 +34,9 @@
 ## 22nd of May
 - Used the Segger debugging logs to find out that yesterday's error was a stack overflow issue.
 - Increased the BT_TX stack size, but the issue still persists. Will find a fix later.
+
+## 25th of May
+- Further increased the BT_TX stack size to significantly more than it was previously. The mesh network now works.
+
+## 26th of May
+- Rigorously tested the mesh network by trying many permutations of the spacing of the two Thingy:52 devices. There are distances where the phone can't directly turn on/off one of the Thingy:52s, but with the other device between them, it can.
