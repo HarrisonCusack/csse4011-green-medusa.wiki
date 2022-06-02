@@ -52,8 +52,25 @@
 - Tried to add a sensor server, but didn't seem to work. Will look into it more tomorrow.
 
 ## 30th of May
-- Finished implementing what should supposedly be the custom configuration server, but there are problems. Will be testing this over the next few days.
-
-## 31st of May
 - Finally able to send sensor data over the mesh network from Thingy:52 to dongle.
 - The communication is only one-way at the moment, and extremely buggy. Will be polishing this up soon.
+
+## 31st of May
+- Both sending and receiving are now working. The dongle sends a request to everyone, and they all send their sensor values back.
+- Began work on the poster.
+
+## 1st of June
+- Data has been loaded into a Python script.
+- CLI is now working - i.e. users can request data that they want specifically.
+- Mesh is no longer buggy - all messages began coming through after we increased the message queue size.
+- Began work on the web dashboard.
+
+## 2nd of June
+- Fixed the problem where we need two open serial ports. Now, we type commands into the Python script, and they are put into the PC as CLI input.
+- Time synchronisation is now working - i.e. all devices have a universal reference, meaning that even for a large mesh, our timestamps will be accurate.
+- Poster is completed.
+- Web dashboard is finished, and works well.
+
+## 3rd of June
+- Kalman filter is all finished - some signals are now processed for higher accuracy.
+- Battery level indicator is finished, demonstrating extra innovation.
