@@ -40,3 +40,19 @@
 
 ## 26th of May
 - Rigorously tested the mesh network by trying many permutations of the spacing of the two Thingy:52 devices. There are distances where the phone can't directly turn on/off one of the Thingy:52s, but with the other device between them, it can.
+
+## 27th of May
+- Used the other mesh sample project on Zephyr to provision the devices in code instead of using a phone.
+
+## 28th of May
+- Begun creating a custom configuration server to send sensor data.
+
+## 29th of May
+- Found some online resources which provide useful background information about mesh networks over Bluetooth.
+- Tried to add a sensor server, but didn't seem to work. Will look into it more tomorrow.
+
+## 30th of May
+- Finished implementing the custom configuration server, but there are problems. Will be testing this over the next few days.
+
+## 31st of May
+- 
