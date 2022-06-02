@@ -52,7 +52,8 @@
 - Tried to add a sensor server, but didn't seem to work. Will look into it more tomorrow.
 
 ## 30th of May
-- Finished implementing the custom configuration server, but there are problems. Will be testing this over the next few days.
+- Finished implementing what should supposedly be the custom configuration server, but there are problems. Will be testing this over the next few days.
 
 ## 31st of May
-- 
+- Finally able to send sensor data over the mesh network from Thingy:52 to dongle.
+- The communication is only one-way at the moment, and extremely buggy. Will be polishing this up soon.
