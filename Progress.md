@@ -70,6 +70,7 @@
 - Time synchronisation is now working - i.e. all devices have a universal reference, meaning that even for a large mesh, our timestamps will be accurate.
 - Poster is completed.
 - Web dashboard is finished, and works well.
+- Error checking in the CLI is all done.
 
 ## 3rd of June
 - Kalman filter is all finished - some signals are now processed for higher accuracy.
